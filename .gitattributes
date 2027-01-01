@@ -1,0 +1,16 @@
+# VB6 source must remain CRLF in the working tree.
+*.frm text eol=crlf
+*.bas text eol=crlf
+*.cls text eol=crlf
+*.vbp text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary resources and dependencies
+*.frx binary
+*.ico binary
+*.png binary
+*.jpg binary
+*.exe binary
+*.ocx binary
+*.dll binary
+*.tlb binary

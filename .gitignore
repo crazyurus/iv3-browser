@@ -1,0 +1,39 @@
+# VB6 / IDE generated files
+*.log
+*.vbw
+*.vbg
+*.oca
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.scc
+MSSCCPRJ.SCC
+
+# Local backup files
+*.bak
+*.原始备份.*
+
+# Windows generated files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Generated type-library analysis dump
+/tlb_dump.txt
+
+# Root build outputs and duplicated manifests
+/Demo.exe
+/Demo.exe.manifest
+/Cr4zyUru5Browser.exe.manifest
+/build*.log
+
+# Bin directory: ignore old/unrelated binaries, keep current release and runtime files
+/Bin/*
+!/Bin/Cr4zyUru5Browser.exe
+!/Bin/Cr4zyUru5Browser.exe.manifest
+!/Bin/IV3.ocx
+!/Bin/Icons/
+/Bin/Icons/*
+!/Bin/Icons/ie-*.ico
